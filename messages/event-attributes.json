@@ -5,6 +5,6 @@
   },
   "event_type": {
     "DataType": "String",
-    "StringValue": "Concert"
+    "StringValue": "Sport"
   }
 }
